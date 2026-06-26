@@ -14,7 +14,7 @@ def parse_results(filename):
 
             # Match:
             # Running bubble_sort with argument 16
-            m = re.match(r"Running\s+(\w+)\s+with\s+argument\s+(\d+)", line)
+            m = re.match(r"Running\s./+(\w+)\s+with\s+argument\s+(\d+)", line)
             if m:
                 current_algo = m.group(1)
                 current_arg = int(m.group(2))
